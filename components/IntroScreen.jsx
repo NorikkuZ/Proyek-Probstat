@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { SvgBrandLogo } from "./PixelAssets";
 
 export default function IntroScreen({
   visible,
@@ -110,7 +111,7 @@ export default function IntroScreen({
       hidden={!visible}
       tabIndex={0}
       role="region"
-      aria-label="Layar pembuka Stat Peluang OS. Klik di mana saja atau tekan Enter untuk mulai."
+      aria-label="Layar pembuka STATPEL. Klik di mana saja atau tekan Enter untuk mulai."
       onClick={mulai}
       onKeyDown={handleKeyDown}
     >
@@ -152,24 +153,9 @@ export default function IntroScreen({
 
       <header className="intro-top">
         <div className="intro-logo">
-          <svg viewBox="0 0 24 16" width="46" height="31" shapeRendering="crispEdges" aria-hidden="true">
-            <rect x="1" y="2" width="14" height="10" fill="#231f3a" />
-            <rect x="2" y="3" width="12" height="8" fill="#f4f9ff" />
-            <rect x="3" y="4" width="10" height="2" fill="#231f3a" />
-            <rect x="3" y="7" width="7" height="3" fill="#231f3a" />
-            <rect x="4" y="8" width="5" height="1" fill="#f4f9ff" />
-            <rect x="15" y="5" width="8" height="7" fill="#231f3a" />
-            <rect x="16" y="6" width="6" height="5" fill="#f4f9ff" />
-            <rect x="16" y="6" width="4" height="2" fill="#231f3a" />
-            <rect x="3" y="11" width="5" height="4" fill="#231f3a" />
-            <rect x="4" y="12" width="3" height="2" fill="#f4f9ff" />
-            <rect x="16" y="11" width="5" height="4" fill="#231f3a" />
-            <rect x="17" y="12" width="3" height="2" fill="#f4f9ff" />
-          </svg>
-          <span>
-            STAT PELUANG
-            <br />
-            OS
+          <SvgBrandLogo size={30} className="brand-icon" />
+          <span className="brand-wordmark">
+            STAT<span className="brand-accent">PEL</span>
           </span>
         </div>
         <p className="intro-blurb">
@@ -400,13 +386,13 @@ export default function IntroScreen({
       </div>
 
       <h1 className="intro-judul">
-        <span className="j1">STAT PELUANG OS</span>
+        <span className="j1">STATPEL</span>
         <span className="j2">Belajar</span>
         <span className="j3">lebih</span>
         <span className="j4">mudah</span>
       </h1>
 
-      <p className="intro-url">Stat Peluang OS / klik truk untuk mulai</p>
+      <p className="intro-url">STATPEL / klik truk untuk mulai</p>
 
       <svg className="kilau k1" viewBox="0 0 11 11" shapeRendering="crispEdges" aria-hidden="true">
         <rect x="4" y="0" width="3" height="11" fill="#f7c038" />

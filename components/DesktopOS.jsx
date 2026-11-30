@@ -7,6 +7,7 @@ import IntroScreen from "./IntroScreen";
 import SimulasiWindow from "./SimulasiWindow";
 import {
   SvgBebekKuis,
+  SvgBrandLogo,
   SvgBungaTanya,
   SvgIkonGabungan,
   SvgMrComputer,
@@ -164,7 +165,7 @@ export default function DesktopOS() {
           <div className="hero-copy">
             <div className="speech-bubble">
               Halo teman-teman! Yuk belajar sambil bermain di dunia{" "}
-              <b>Stat Peluang OS</b>!
+              <b>STATPEL</b>!
             </div>
             <h1>Catatan &amp; Simulasi Probabilitas dan Statistika</h1>
             <p>
@@ -753,23 +754,10 @@ export default function DesktopOS() {
             navigate("#/");
           }}
         >
-          <svg
-            viewBox="0 0 16 16"
-            width="22"
-            height="22"
-            shapeRendering="crispEdges"
-            aria-hidden="true"
-          >
-            <rect x="4" y="1" width="8" height="2" fill="#5a4e6b" />
-            <rect x="2" y="3" width="12" height="1" fill="#3b324a" />
-            <rect x="2" y="4" width="12" height="8" fill="#5ce1e6" />
-            <rect x="3" y="5" width="10" height="6" fill="#ffea6c" />
-            <rect x="5" y="6" width="2" height="2" fill="#231924" />
-            <rect x="9" y="6" width="2" height="2" fill="#231924" />
-            <rect x="5" y="9" width="6" height="1" fill="#231924" />
-            <rect x="1" y="12" width="14" height="2" fill="#4cc9f0" />
-          </svg>
-          Stat <span>Peluang</span> OS
+          <SvgBrandLogo size={24} className="brand-icon" />
+          <span className="brand-wordmark">
+            STAT<span className="brand-accent">PEL</span>
+          </span>
         </a>
         <div className="nav-kanan">
           <button
@@ -1000,12 +988,190 @@ export default function DesktopOS() {
       </div>
 
       <footer className="os-footer">
-        <div className="os-footer-bar">
-          <span className="sys-badge">[SISTEM AKTIF]</span>
-          <span className="os-footer-name">Stat Peluang OS </span>
-          <span className="os-footer-meta">
-            Praktikum Probabilitas &amp; Statistika / 2026
-          </span>
+        <div className="footer-shell">
+          <div className="footer-panel">
+            <div className="footer-top-grid">
+              <div className="footer-block footer-brand">
+                <a
+                  href="#/"
+                  className="footer-logo"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    navigate("#/");
+                  }}
+                >
+                  <SvgBrandLogo size={28} className="brand-icon" />
+                  <span className="brand-wordmark">
+                    STAT<span className="brand-accent">PEL</span>
+                  </span>
+                </a>
+                <p className="footer-tagline">
+                  Belajar Probabilitas dan Statistika dengan Cara yang Lebih Interaktif.
+                </p>
+                <p className="footer-desc">
+                  STATPEL merupakan media pembelajaran digital yang dirancang untuk membantu peserta didik memahami konsep probabilitas dan statistika melalui materi pembelajaran, simulasi interaktif, serta latihan soal yang mudah dipahami.
+                </p>
+              </div>
+
+              <div className="footer-block footer-goal">
+                <h2 className="footer-heading">TUJUAN PEMBELAJARAN</h2>
+                <p className="footer-desc">
+                  Menghadirkan pengalaman belajar Probabilitas dan Statistika yang lebih menarik, interaktif, dan mudah dipahami melalui pemanfaatan teknologi digital.
+                </p>
+                <p className="footer-note">
+                  Digunakan sebagai media pendukung kegiatan pengajaran dan pembelajaran di{" "}
+                  <strong>SMPN 3 Laguboti</strong>.
+                </p>
+              </div>
+
+              <nav className="footer-block footer-nav" aria-label="Navigasi Footer">
+                <h2 className="footer-heading">NAVIGASI</h2>
+                <ul className="footer-nav-list">
+                  <li>
+                    <a
+                      href="#/"
+                      className={page === "" ? "aktif" : ""}
+                      aria-current={page === "" ? "page" : undefined}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        navigate("#/");
+                      }}
+                    >
+                      Beranda
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="#/materi"
+                      className={page === "materi" ? "aktif" : ""}
+                      aria-current={page === "materi" ? "page" : undefined}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        navigate("#/materi");
+                      }}
+                    >
+                      Materi
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="#/simulasi"
+                      className={page === "simulasi" ? "aktif" : ""}
+                      aria-current={page === "simulasi" ? "page" : undefined}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        navigate("#/simulasi");
+                      }}
+                    >
+                      Simulasi
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="#/latihan"
+                      className={page === "latihan" ? "aktif" : ""}
+                      aria-current={page === "latihan" ? "page" : undefined}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        navigate("#/latihan");
+                      }}
+                    >
+                      Kuis
+                    </a>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+
+            <div className="footer-meta-grid">
+              <div className="footer-block">
+                <h2 className="footer-heading">PENGEMBANG</h2>
+                <p className="footer-desc">
+                  Institut Teknologi Del | Bidang pembelajaran: Probabilitas dan Statistika
+                </p>
+                <a
+                  href="https://www.del.ac.id/"
+                  className="footer-ext-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  https://www.del.ac.id/
+                </a>
+              </div>
+
+              <div className="footer-block">
+                <h2 className="footer-heading">REFERENSI PEMBELAJARAN</h2>
+                <a
+                  href="https://openstax.org/books/introductory-statistics-2e/pages/3-introduction"
+                  className="footer-ext-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  OpenStax - Introductory Statistics 2e
+                </a>
+                <p className="footer-desc">
+                  Referensi pembelajaran terbuka untuk memahami konsep dasar probabilitas dan statistika.
+                </p>
+              </div>
+
+              <div className="footer-block">
+                <h2 className="footer-heading">HUBUNGI KAMI</h2>
+                <ul className="footer-contact-list">
+                  <li>
+                    <a
+                      href="https://wa.me/"
+                      className="footer-contact-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="18"
+                        height="18"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        shapeRendering="geometricPrecision"
+                        aria-hidden="true"
+                      >
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                        <path d="M9.5 9.5c.3 1.4 1.6 3.1 3.3 4 .5.3 1.1.2 1.5-.2l.7-.7c.3-.3.8-.3 1.1 0l1.1 1.1" />
+                      </svg>
+                      <span>[MASUKKAN NOMOR WHATSAPP]</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="mailto:" className="footer-contact-link">
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="18"
+                        height="18"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        shapeRendering="geometricPrecision"
+                        aria-hidden="true"
+                      >
+                        <rect x="3" y="5" width="18" height="14" rx="1" />
+                        <path d="m3 7 9 6 9-6" />
+                      </svg>
+                      <span>[MASUKKAN ALAMAT EMAIL]</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div className="footer-bottom">
+              <p className="footer-copy">
+                &copy; 2026 STATPEL. Media Pembelajaran Probabilitas dan Statistika.
+              </p>
+            </div>
+          </div>
         </div>
       </footer>
 

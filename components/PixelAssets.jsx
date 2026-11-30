@@ -1,5 +1,33 @@
 import katex from "katex";
 
+export function SvgBrandLogo({ size = 24, className = "" }) {
+  return (
+    <svg
+      className={className || undefined}
+      viewBox="0 0 16 16"
+      width={size}
+      height={size}
+      shapeRendering="crispEdges"
+      aria-hidden="true"
+    >
+      <rect x="5" y="0" width="6" height="2" fill="#231924" />
+      <rect x="6" y="1" width="4" height="1" fill="#ffea00" />
+      <rect x="1" y="2" width="14" height="10" fill="#231924" />
+      <rect x="2" y="3" width="12" height="8" fill="#4cc9f0" />
+      <rect x="2" y="3" width="12" height="1" fill="#72efdd" />
+      <rect x="3" y="4" width="10" height="6" fill="#fff5c0" />
+      <rect x="5" y="5" width="2" height="2" fill="#231924" />
+      <rect x="9" y="5" width="2" height="2" fill="#231924" />
+      <rect x="4" y="7" width="1" height="1" fill="#ff2a85" />
+      <rect x="11" y="7" width="1" height="1" fill="#ff2a85" />
+      <rect x="6" y="8" width="4" height="1" fill="#231924" />
+      <rect x="4" y="12" width="8" height="1" fill="#231924" />
+      <rect x="2" y="13" width="12" height="3" fill="#231924" />
+      <rect x="3" y="14" width="10" height="1" fill="#ff9f1c" />
+    </svg>
+  );
+}
+
 export function WinBar({ judul, tema = "bar-pink" }) {
   return (
     <div className={`win-bar ${tema}`}>
