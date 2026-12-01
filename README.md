@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# STATPEL — Media Pembelajaran Probabilitas & Statistika Interaktif
 
-## Getting Started
+<p>
+  <img src="./public/badges/nextjs.svg" alt="Next.js 16" />
+  <img src="./public/badges/js.svg" alt="JavaScript" />
+  <img src="./public/badges/chartjs.svg" alt="Chart.js" />
+  <img src="./public/badges/katex.svg" alt="KaTeX" />
+  <img src="./public/badges/vercel.svg" alt="Vercel" />
+</p>
 
-First, run the development server:
+**STATPEL** adalah platform pembelajaran digital interaktif bergaya *Pastel Retro* yang dirancang untuk membantu peserta didik memahami konsep **Probabilitas dan Statistika** secara visual, menyenangkan, dan mudah dipahami. Digunakan sebagai media pendukung kegiatan pengajaran dan pembelajaran di **SMPN 3 Laguboti**.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Live Website: **https://vercel.app**
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Fitur Utama
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **23 Modul Materi Terstruktur (7 Kategori):** Mulai dari konsep dasar peluang, komplemen kejadian, frekuensi harapan, peluang majemuk, permutasi & kombinasi, hingga pengenalan distribusi diskrit dan kontinu lengkap dengan render rumus matematika menggunakan **KaTeX**.
+- **Laboratorium Simulasi Interaktif:** Eksperimen peluang secara *real-time* dengan visualisasi grafik dinamis (**Chart.js**) untuk menguji perubahan parameter secara langsung.
+- **45 Bank Latihan Soal & Timer:** Kuis mandiri interaktif per kategori lengkap dengan penghitung waktu, evaluasi skor langsung, dan pembahasan.
+- **Antarmuka Ramah Siswa:** Desain visual *Pastel Retro* dengan aset *pixel-art* tajam (`crispEdges`), animasi pembuka interaktif, serta responsif di perangkat desktop maupun *smartphone*.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Teknologi yang Digunakan
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Framework:** Next.js 16 (App Router)
+- **Styling & Tipografi:** Custom Retro CSS + Google Fonts (`Fredoka` & `Plus Jakarta Sans`)
+- **Visualisasi Data:** Chart.js
+- **Notasi Matematika:** KaTeX
+- **Deployment:** Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Struktur Proyek
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `app/` — Konfigurasi halaman utama, layout, metadata, dan `globals.css`
+- `components/` — Komponen interaktif (`IntroScreen`, `DesktopOS`, `SimulasiWindow`, `PixelAssets`)
+- `data/` — Modul `materi.js` (23 materi) dan `soal.js` (45 soal evaluasi)
+- `public/` — Aset statis dan ikon aplikasi
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## Cara Menjalankan di Lokal
+
+1. Clone repositori ini lalu masuk ke foldernya:
+   `git clone https://github.com`
+2. Instal semua paket:
+   `npm install`
+3. Jalankan server pengembangan:
+   `npm run dev`
+4. Buka `http://localhost:3000` di browser.
+
+---
+
+## Referensi & Pengembang
+
+- **Referensi Materi:** OpenStax – Introductory Statistics 2e
+- **Pengembang:** Mahasiswa Institut Teknologi Del — Bidang Pembelajaran Probabilitas dan Statistika.
