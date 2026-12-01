@@ -1,4 +1,4 @@
-# STATPEL — Media Pembelajaran Probabilitas & Statistika Interaktif
+# STATPEL Media Pembelajaran Probabilitas & Statistika Interaktif
 
 ![Next.js 16](public/badges/nextjs.svg?v=2) ![JavaScript](public/badges/js.svg?v=2) ![Chart.js](public/badges/chartjs.svg?v=2) ![KaTeX](public/badges/katex.svg?v=2) ![Vercel](public/badges/vercel.svg?v=2)
 
