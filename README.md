@@ -30,10 +30,10 @@ Live Website: **https://proyek-probstat.vercel.app**
 
 ## Struktur Proyek
 
-- `app/` — Konfigurasi halaman utama, layout, metadata, dan `globals.css`
-- `components/` — Komponen interaktif (`IntroScreen`, `DesktopOS`, `SimulasiWindow`, `PixelAssets`)
-- `data/` — Modul `materi.js` (23 materi) dan `soal.js` (45 soal evaluasi)
-- `public/` — Aset statis dan ikon aplikasi
+- `app/` Konfigurasi halaman utama, layout, metadata, dan `globals.css`
+- `components/` Komponen interaktif (`IntroScreen`, `DesktopOS`, `SimulasiWindow`, `PixelAssets`)
+- `data/` Modul `materi.js` (23 materi) dan `soal.js` (45 soal evaluasi)
+- `public/` Aset statis dan ikon aplikasi
 
 ---
 
@@ -51,5 +51,5 @@ Live Website: **https://proyek-probstat.vercel.app**
 
 ## Referensi & Pengembang
 
-- **Referensi Materi:** OpenStax – Introductory Statistics 2e
-- **Pengembang:** Mahasiswa Institut Teknologi Del — Bidang Pembelajaran Probabilitas dan Statistika.
+- **Referensi Materi:** [OpenStax – Introductory Statistics 2e](https://openstax.org)
+- **Pengembang:** Julius Purba, KELOMPOK 1
