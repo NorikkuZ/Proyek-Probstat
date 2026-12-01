@@ -1534,16 +1534,16 @@ footer.os-footer button:focus-visible {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  min-height: 38px;
-  padding: 5px 10px;
+  min-height: 44px;
+  padding: 6px 12px;
   border: 2px solid #2b649c;
   background: #0f2d4a;
-  font-family: var(--font-body);
-  font-size: 0.86rem;
+  font-family: var(--font-ui);
+  font-size: 0.88rem;
   font-weight: 600;
   color: #f8fafc;
   overflow-wrap: anywhere;
-  transition: background 0.1s, border-color 0.1s, color 0.1s;
+  transition: background 0.1s, border-color 0.1s, color 0.1s, transform 0.08s;
 }
 
 .footer-contact-link svg {
@@ -1555,6 +1555,11 @@ footer.os-footer button:focus-visible {
   background: #1b4978;
   border-color: #ffd54f;
   color: #ffe066;
+  transform: translateY(-1px);
+}
+
+.footer-contact-link:active {
+  transform: translate(1px, 1px);
 }
 
 .footer-bottom {

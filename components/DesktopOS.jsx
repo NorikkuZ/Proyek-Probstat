@@ -1119,7 +1119,7 @@ export default function DesktopOS() {
                 <ul className="footer-contact-list">
                   <li>
                     <a
-                      href="https://wa.me/"
+                      href="https://wa.me/6289508649191"
                       className="footer-contact-link"
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1128,22 +1128,21 @@ export default function DesktopOS() {
                         viewBox="0 0 24 24"
                         width="18"
                         height="18"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
+                        fill="#25D366"
+                        fillRule="evenodd"
                         shapeRendering="geometricPrecision"
                         aria-hidden="true"
                       >
-                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                        <path d="M9.5 9.5c.3 1.4 1.6 3.1 3.3 4 .5.3 1.1.2 1.5-.2l.7-.7c.3-.3.8-.3 1.1 0l1.1 1.1" />
+                        <path d="M12.04 2C6.51 2 2.02 6.49 2.02 12.02c0 1.76.46 3.48 1.34 5L2 22l5.12-1.34a9.97 9.97 0 0 0 4.92 1.3h.01c5.52 0 10.01-4.49 10.01-10.02C22.06 6.49 17.57 2 12.04 2Zm5.83 14.21c-.25.7-1.44 1.34-2 1.42-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.3-5.09-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.25.59.84 2.04.91 2.19.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.13.08.73-.17 1.43Z" />
                       </svg>
-                      <span>[MASUKKAN NOMOR WHATSAPP]</span>
+                      <span>Chat via WhatsApp</span>
                     </a>
                   </li>
                   <li>
-                    <a href="mailto:" className="footer-contact-link">
+                    <a
+                      href="mailto:juliuspratamapurba@gmail.com"
+                      className="footer-contact-link"
+                    >
                       <svg
                         viewBox="0 0 24 24"
                         width="18"
@@ -1159,7 +1158,7 @@ export default function DesktopOS() {
                         <rect x="3" y="5" width="18" height="14" rx="1" />
                         <path d="m3 7 9 6 9-6" />
                       </svg>
-                      <span>[MASUKKAN ALAMAT EMAIL]</span>
+                      <span>Kirim Email</span>
                     </a>
                   </li>
                 </ul>
