@@ -1,12 +1,7 @@
 # STATPEL — Media Pembelajaran Probabilitas & Statistika Interaktif
 
-<p>
-  <img src="./public/badges/nextjs.svg" alt="Next.js 16" />
-  <img src="./public/badges/js.svg" alt="JavaScript" />
-  <img src="./public/badges/chartjs.svg" alt="Chart.js" />
-  <img src="./public/badges/katex.svg" alt="KaTeX" />
-  <img src="./public/badges/vercel.svg" alt="Vercel" />
-</p>
+![Next.js 16](public/badges/nextjs.svg?v=2) ![JavaScript](public/badges/js.svg?v=2) ![Chart.js](public/badges/chartjs.svg?v=2) ![KaTeX](public/badges/katex.svg?v=2) ![Vercel](public/badges/vercel.svg?v=2)
+
 
 **STATPEL** adalah platform pembelajaran digital interaktif bergaya *Pastel Retro* yang dirancang untuk membantu peserta didik memahami konsep **Probabilitas dan Statistika** secara visual, menyenangkan, dan mudah dipahami. Digunakan sebagai media pendukung kegiatan pengajaran dan pembelajaran di **SMPN 3 Laguboti**.
 
