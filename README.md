@@ -10,7 +10,7 @@
 
 **STATPEL** adalah platform pembelajaran digital interaktif bergaya *Pastel Retro* yang dirancang untuk membantu peserta didik memahami konsep **Probabilitas dan Statistika** secara visual, menyenangkan, dan mudah dipahami. Digunakan sebagai media pendukung kegiatan pengajaran dan pembelajaran di **SMPN 3 Laguboti**.
 
-Live Website: **https://vercel.app**
+Live Website: **https://proyek-probstat.vercel.app**
 
 ---
 
